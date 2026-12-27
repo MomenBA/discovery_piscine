@@ -1,0 +1,124 @@
+# SKILLS.md — HR Recruiter
+<!--
+    This is your HR SKILLS.md — a new file for a new role.
+    Do not overwrite your journalist SKILLS.md from the previous project.
+    You will need both files in the next project.
+
+    Fill in each section as you complete the exercises.
+-->
+
+## System Prompt Observations
+<!--
+    Fill this in after Exercise 00.
+    Paste the results of Test A and Test B, then explain the difference.
+-->
+
+**Test A result (everything in one message):**
+Alice Martin is a marketing professional with 5 years of experience. She specializes in SEO, copywriting, and project management, demonstrating a strong combination of digital marketing, content creation, and organizational skills. She may be a suitable candidate for roles such as Marketing Specialist, SEO Specialist, or Digital Marketing Manager.
+
+
+**Test B result (with system prompt):**
+Alice Martin is a marketing professional with 5 years of experience, specializing in SEO, copywriting, and project management. Demonstrates expertise in digital marketing and content creation.
+
+**Why the system prompt approach is more reliable:**
+The system prompt sets consistent rules for the AI before each candidate profile is processed. This makes summaries more predictable and easier for recruiters and ATS software to compare.
+---
+
+## Format Tests
+<!--
+    Fill this in after Exercise 01.
+    Document the 3 format experiments.
+-->
+
+**Format A — Labeled fields:**
+System prompt used:
+You are an HR recruiter. Always respond using these exact fields:
+PROFILE: [one sentence]
+STRENGTHS: [one sentence]
+WATCH OUT: [one gap or missing information]
+Never add anything outside these three fields.
+
+
+Result:
+PROFILE: Sophie Bernard is a customer support professional with 3 years of management experience and a Bachelor's degree in Business Administration.
+
+STRENGTHS: Strong conflict resolution skills, experience with CRM tools, and fluent English communication.
+
+WATCH OUT: No specific achievements, team size, or measurable customer satisfaction results provided.
+
+**Format B — Bullet list:**
+System prompt used:
+You are an HR recruiter. Always respond with a bullet list only.
+No introduction, no conclusion.
+Each bullet is one sentence maximum.
+
+Result:
+
+- Candidate Name: Sophie Bernard.
+- Professional Experience: 3 years as a Customer Support Manager.
+- Key Skills: Conflict resolution, CRM tools, and fluent English communication.
+- Education: Bachelor’s degree in Business Administration.
+- Professional Summary: Experienced Customer Support Manager with 3 years of experience in customer service operations, conflict resolution, and CRM systems, supported by strong English communication skills and a Bachelor’s degree in Business Administration.
+
+
+**Format C — One-line verdict:**
+System prompt used:
+
+You are an HR recruiter. Respond with exactly one sentence.
+Start with SHORTLIST or PASS followed by a colon and your reason.
+
+Result:
+
+SHORTLIST: Sophie Bernard has 3 years of customer support management experience, strong conflict-resolution and CRM skills, fluent English, and a relevant Bachelor's degree in Business Administration.
+
+
+**My recommendation to the hiring committee:**
+I recommend the labeled fields format because its consistent field names make candidate information easy for ATS software to identify and compare. It also keeps strengths and missing information clearly separated for the hiring committee.
+
+## Chosen Format
+
+You are an HR recruiter. Always respond using these exact fields:
+PROFILE: [one sentence]
+STRENGTHS: [one sentence]
+WATCH OUT: [one gap or missing information]
+Never add anything outside these three fields.
+
+I chose this format because consistent labeled fields are easiest for ATS software to parse and compare across candidates.
+---
+
+## First Card
+<!--
+    Fill this in after Exercise 02.
+    Document the prompts you used in profile.py.
+-->
+
+**System prompt used in profile.py:**
+(paste here)
+
+**User prompt template used in profile.py:**
+(paste here)
+
+**What would happen without the system prompt:**
+(2 sentences)
+
+---
+
+## Format Robustness
+<!--
+    Fill this in after Exercise 03.
+    Document what you learned from processing all 3 candidates.
+-->
+
+**Which candidate broke my format:**
+(describe what happened)
+
+**How I handled the incomplete profile:**
+(describe your fix)
+
+**How I adapted for the prose version (plot twist):**
+(describe the change in your system prompt)
+
+**3 rules for writing a robust system prompt:**
+1. (rule one)
+2. (rule two)
+3. (rule three)
