@@ -1,0 +1,62 @@
+# Agentic 3x0 — Exercise 00
+
+## Data vs Invention
+
+### Test A — no data
+
+**Prompt:**
+
+You are a sales representative at a software company.
+Write a short outreach email for a prospect
+in the healthcare industry.
+
+**Result:**
+
+Hi [Prospect Name],
+
+I hope you're doing well.
+
+I'm reaching out to introduce our software solutions, designed to help healthcare organizations streamline operations, improve workflow efficiency, and enhance patient experiences.
+
+I'd love to learn more about your organization's current challenges and explore how we could support your goals.
+
+Would you be available for a brief 15-minute call next week?
+
+Best regards,  
+[Your Name]  
+Sales Representative  
+[Company Name]
+
+### Test B — with real data
+
+**Prompt:**
+
+You are a sales representative at a software company.
+Here is the profile of a prospect:
+Company: MediCare Solutions
+Industry: Healthcare
+Size: 120 employees
+Current tools: Excel, paper-based patient records
+Pain point: No centralized patient data system, heavy manual workload
+Contact: Sophie Nguyen, Operations Manager
+Note: Looking for a solution before their Q3 audit.
+Write a short outreach email addressed to Sophie Nguyen.
+Reference at least 2 specific details from her profile.
+Do not invent any information that is not in the profile.
+
+**Result:**
+
+Hi Sophie,
+
+I hope you're doing well.
+
+I noticed that MediCare Solutions currently relies on Excel and paper-based patient records, which can create a heavy manual workload and make centralized data management challenging.
+
+As Operations Manager, you may be looking for ways to streamline these processes, especially with your Q3 audit approaching.
+
+I'd love to introduce you to how our software solutions could help simplify patient data management and reduce manual work.
+
+Would you be available for a brief conversation to explore this?
+
+Best regards,  
+Sales Representative
